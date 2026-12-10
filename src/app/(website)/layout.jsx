@@ -5,11 +5,23 @@ import Partner from "@/components/Partner";
 import TalkExpert from "@/components/TalkExpert";
 import Testimonial from "@/components/Testimonial";
 
+// export const metadata = {
+//   verification: {
+//     google: "oIA9XRcGyCqT7fFuK4mAYI0t5P7gE1e21yu-vyBrRls",
+//   },
+// };
+
+
 export const metadata = {
   verification: {
     google: "oIA9XRcGyCqT7fFuK4mAYI0t5P7gE1e21yu-vyBrRls",
   },
+  other: {
+    "business-profile-verification":
+      "91V_uUaoR1PSGQV_fI0qbpAWV7dSBiJrSUIZV-sr7aY",
+  },
 };
+
 
 async function getDestinations() {
   const res = await fetch(`${process.env.API_BASE}/api/destinations`, {
