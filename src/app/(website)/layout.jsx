@@ -18,7 +18,7 @@ export const metadata = {
   },
   other: {
     "business-profile-verification":
-      "91V_uUaoR1PSGQV_fI0qbpAWV7dSBiJrSUIZV-sr7aY",
+      "g4ZA0UGfxr5pYGEMZe8aHaymibTHtiJRvnB41pcmEKY",
   },
 };
 
